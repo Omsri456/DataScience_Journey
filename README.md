@@ -1,4 +1,4 @@
-# Data Science Journey
+s# Data Science Journey
 
 A hands-on collection of notebooks and datasets covering the foundational stages
 of learning data science with Python.
